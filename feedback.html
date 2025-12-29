@@ -1,0 +1,224 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+
+  
+  <meta content="text/html; charset=ISO-8859-1" http-equiv="content-type"><title>feedback</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style type="text/css">
+  .share-btn {
+    /* Position fixed to the top right corner */
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    
+    /* Exact Rectangle Size */
+    width: 2cm;
+    height: 1cm;
+    
+    /* Styling */
+    background-color: #ff9900; /* Code Vimarsh Orange */
+    color: white;
+    border: 1px solid white;   /* Added a small border for a sharp look */
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 10px;           /* Smaller text to fit the 1cm height */
+    font-weight: bold;
+    text-transform: uppercase;
+    z-index: 1000;
+    
+    /* Remove default button padding/rounded corners */
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .share-btn:hover {
+    background-color: #e68a00;
+  }
+</style>
+  
+  
+  <script>
+function VF()
+{
+var x=document.feedback.email.value;
+var y=document.feedback.feedback.value;
+if(x==null || x=="")
+{
+alert("please enter your email");
+document.feedback.email.focus();
+return false;
+}
+if(y==null || y=="")
+{
+alert("please enter your feedback");
+document.feedback.feedback.focus();
+return false;
+}
+}
+  </script>
+  <style>
+  .social-container {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .social-btn {
+    display: inline-block;
+    width: 150px; /* Slightly wider to fit icon + text */
+    padding: 10px;
+    margin: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border-radius: 4px;
+    transition: 0.3s;
+  }
+  .social-btn i {
+    margin-right: 8px; /* Space between icon and name */
+  }
+  .whatsapp { background-color: #25D366; }
+  .instagram { background-color: #E4405F; }
+  .linkedin { background-color: #0077b5; }
+  .social-btn:hover { opacity: 0.8; transform: scale(1.05); }
+</style>
+  <style type="text/css">
+h1 {
+  font-size: 90%;
+  color: #ff9900;
+  font-style: inherit;
+  text-align: center;
+  line-height: 160%;
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: white;
+  font-family: algerian;
+}
+h2 {
+  color: white;
+  text-align: left;
+  line-height: 120%;
+  text-transform: capitalize;
+  font-size: 110%;
+  font-style: inherit;
+  font-family: Berlin Sans FB Demi;
+  font-weight: bolder;
+  text-decoration: blink;
+}
+
+  </style></head><body style="background-color: black; color: rgb(0, 0, 0); width: 1578px;" alink="#ee0000" link="#0000ee" vlink="#551a8b">
+<form onsubmit="return VF()" method="get" action="index.html" name="feedback">
+  <button class="share-btn" onclick="shareSite()">SHARE</button>
+
+<table style="text-align: left; height: 916px; width: 1570px; background-color: black;" border="0" cellpadding="2" cellspacing="2">
+    <tbody>
+      <script>
+function shareSite() {
+  if (navigator.share) {
+    navigator.share({
+      title: 'Code Vimarsh',
+      text: 'Check out the official website of Code Vimarsh!',
+      url: window.location.href
+    }).catch((error) => console.log('Error sharing:', error));
+  } else {
+    alert("Copy this link to share: " + window.location.href);
+  }
+}
+</script>
+      <tr>
+        <td style="vertical-align: top; width: 1493px;">
+        <table style="text-align: left; width: 1545px; height: 286px; background-color: black;" border="0" cellpadding="2" cellspacing="2">
+          <tbody>
+            <tr>
+              <td style="vertical-align: top; text-align: center;">
+              <h1 style="text-align: center; background-color: black;"><br>
+              </h1>
+              <h1 style="text-align: center; background-color: black;"><big><big><big><big><big><big>CODE
+VIMARSH <br>
+              </big></big></big></big></big></big></h1>
+              <br>
+              <h1 style="text-align: center; background-color: black;"><big><big><big><big>Empowering
+the next generation of developers through <br>
+              </big></big></big></big></h1>
+              <h1 style="text-align: center; background-color: black;"><big><big><big><big>collaboration
+and innovatio </big></big></big></big></h1>
+              </td>
+              <td style="vertical-align: top; text-align: center;"> <img style="width: 271px; height: 269px;" alt="" src="CODE_VIMARSH-logo.jpeg"><br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        </td>
+      </tr>
+      <tr>
+        
+        <td style="vertical-align: top;"><big style="text-decoration: underline;"><big><big><br>
+        </big></big></big>
+        <h2 style="text-decoration: underline; background-color: black;"><big><big><big>feedback
+:</big></big></big></h2>
+        <br>
+        <table style="text-align: left; width: 1549px; height: 163px;" border="0" cellpadding="2" cellspacing="2">
+          <tbody>
+            <tr>
+              <td style="vertical-align: top;"><big style="color: white;"><big><big>Email
+:</big></big></big><br>
+              </td>
+              <td style="vertical-align: top;"><big><input size="50" name="email"></big><br>
+              <br>
+              </td>
+            </tr>
+            <tr>
+              <td style="vertical-align: top;"><big style="color: white;"><big><big>Feedback:</big></big></big><br>
+              </td>
+              <td style="vertical-align: top;"><textarea cols="40" rows="5" name="feedback"></textarea><br>
+              </td>
+            </tr>
+            <tr>
+              <td style="vertical-align: top;"><br>
+              </td>
+              <td style="vertical-align: top;"><input name="submit" value="submit" type="submit"><br>
+              <br>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <br>
+        <br>
+        <br>
+        <div style="text-align: center;"><big style="color: white;"><big><big>contact
+us </big></big></big><br style="color: white;">
+        <big style="color: white;"><big>telephone number :</big></big><big style="color: white;"><big> +91 98765 43210<br>
+Email : codingclub-cse@msubaroda.ac.in</big></big><br style="color: white;">
+        <big><big><br style="color: white;">
+        <br style="color: white;">
+        <br>
+        </big></big></div>
+        <div class="social-container">
+  <a href="https://wa.me/91XXXXXXXXXX" class="social-btn whatsapp" target="_blank">
+    <i class="fa fa-whatsapp"></i> WhatsApp
+  </a>
+  
+  <a href="https://instagram.com/yourusername" class="social-btn instagram" target="_blank">
+    <i class="fa fa-instagram"></i> Instagram
+  </a>
+  
+  <a href="https://www.linkedin.com/in/yourname" class="social-btn linkedin" target="_blank">
+    <i class="fa fa-linkedin"></i> LinkedIn
+  </a>
+</div>
+        <div style="text-align: center;"><big style="color: white;"><big>The
+coding club of
+computer science and engineering dept. of</big></big><br style="color: white;">
+        <img style="width: 280px; height: 225px; color: white;" alt="" src="msu_logo.jpeg"><br>
+        </div>
+        <br>
+        <p><span style="color: white;">�copyright-2024.All right
+reserved.~code vimarsh</span> </p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</form>
+
+</body></html>
